@@ -1,5 +1,4 @@
 # RomainRBL.github.io
-<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><title>Révise ton code</title>
 <meta name="claude:search" content="Site de révision du code de la route français : examen blanc de 40 questions avec images et scènes animées, quiz par thème, erreurs et cours. Style sombre et bleu, pensé pour téléphone.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
